@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>DroAgent · AI 研发协作工作台</title>
+<meta name="description" content="DroAgent 帮助研发团队通过项目会话、任务协作和交付报告，与 AI 一起完成开发、评审和验收。">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="./"><img src="logo.svg" alt="DroAgent"></a>
+    <nav aria-label="站点导航">
+      <ul>
+        <li><a href="./" aria-current="page">产品介绍</a></li>
+        <li><a href="privacy/">隐私政策</a></li>
+        <li><a href="terms/">服务条款</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="tag">AI 研发协作工作台</span>
+        <h1>让 AI 组队，<br><span>为你工作。</span></h1>
+        <p class="lead">在 DroAgent 里，你可以和 AI 一起改代码，也可以把任务交给 AI 团队，等开发和评审完成后再验收。</p>
+        <div class="cta">
+          <a class="btn btn-main" href="#features">了解工作方式</a>
+          <a class="btn btn-ghost" href="privacy/">查看隐私政策</a>
+        </div>
+        <p class="invite">仅向受邀团队开放。请从团队提供的入口登录。</p>
+      </div>
+
+      <div class="art">
+        <svg viewBox="0 0 480 360" role="img" aria-labelledby="art-t">
+          <title id="art-t">项目会话、任务协作与交付报告示意图</title>
+          <defs>
+            <marker id="arw" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0 0 L8 4 L0 8 Z" fill="#5a56b4"/>
+            </marker>
+          </defs>
+
+          <g fill="none" stroke="#5a56b4" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arw)">
+            <path d="M220 99 H256"/>
+            <path d="M120 174 C120 214 170 212 170 246"/>
+            <path d="M360 214 C360 236 330 228 330 246"/>
+          </g>
+
+          <rect x="20" y="24" width="200" height="150" rx="14" fill="#fff" stroke="#e6e6ea"/>
+          <text x="40" y="52" font-size="13" font-weight="600" fill="#55555f">项目会话</text>
+          <rect x="40" y="68" width="140" height="26" rx="13" fill="#f0f0f2"/>
+          <text x="52" y="86" font-size="12" fill="#4a4956">加一个清空按钮</text>
+          <rect x="80" y="104" width="120" height="26" rx="13" fill="#5a56b4"/>
+          <text x="94" y="122" font-size="12" fill="#fff">有输入时显示</text>
+          <rect x="40" y="140" width="100" height="22" rx="11" fill="#f0f0f2"/>
+          <text x="52" y="156" font-size="12" fill="#4a4956">确认方案</text>
+
+          <rect x="260" y="24" width="200" height="190" rx="14" fill="#fff" stroke="#e6e6ea"/>
+          <text x="280" y="52" font-size="13" font-weight="600" fill="#55555f">任务协作</text>
+          <rect x="280" y="68" width="160" height="36" rx="8" fill="#f7f7f8"/>
+          <circle cx="298" cy="86" r="8" fill="#5a56b4"/>
+          <path d="M294 86 l3 3 l5 -6" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="314" y="91" font-size="12" fill="#39384a">完成开发</text>
+          <circle cx="424" cy="86" r="7" fill="#d9d8f0"/>
+          <rect x="280" y="114" width="160" height="36" rx="8" fill="#f7f7f8"/>
+          <circle cx="298" cy="132" r="7.25" fill="#fff" stroke="#5a56b4" stroke-width="1.5"/>
+          <path d="M298 124.75 A7.25 7.25 0 0 1 298 139.25 Z" fill="#5a56b4"/>
+          <text x="314" y="137" font-size="12" fill="#39384a">代码评审</text>
+          <circle cx="424" cy="132" r="7" fill="#d9d8f0"/>
+          <rect x="280" y="160" width="160" height="36" rx="8" fill="#f7f7f8"/>
+          <circle cx="298" cy="178" r="7.25" fill="#fff" stroke="#c4c4cc" stroke-width="1.5"/>
+          <text x="314" y="183" font-size="12" fill="#6a697b">等待验收</text>
+
+          <rect x="110" y="250" width="260" height="96" rx="14" fill="#fff" stroke="#e6e6ea"/>
+          <text x="130" y="276" font-size="13" font-weight="600" fill="#55555f">交付报告</text>
+          <text x="130" y="298" font-size="12" fill="#39384a">搜索框交互优化</text>
+          <text x="130" y="314" font-size="12" fill="#65647a">测试结果</text>
+          <text x="130" y="330" font-size="12" fill="#65647a">待确认事项</text>
+          <rect x="300" y="306" width="10" height="28" rx="2" fill="#5a56b4" opacity=".35"/>
+          <rect x="316" y="296" width="10" height="38" rx="2" fill="#5a56b4" opacity=".6"/>
+          <rect x="332" y="284" width="10" height="50" rx="2" fill="#5a56b4"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="wrap">
+      <h2>从需求到验收</h2>
+      <p class="sub">以「给搜索框加上清空按钮」为例，看看团队怎样协作。</p>
+      <div class="grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5a56b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>
+          </div>
+          <h3>项目会话</h3>
+          <p>在项目里发起会话，让 AI 找到搜索框的代码，确认按钮什么时候出现。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5a56b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l2 2 3-3M4 13l2 2 3-3M12 7h8M12 14h8M12 19h8"/></svg>
+          </div>
+          <h3>任务协作</h3>
+          <p>把需求交给工作流，由开发智能体实现，再由评审智能体检查键盘操作和边界情况。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5a56b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 17v-3M12.5 17v-5M16 17v-2"/></svg>
+          </div>
+          <h3>交付报告</h3>
+          <p>对照报告检查改动和测试结果。发现遗漏时，可以提出修改意见，让团队继续处理。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="access" aria-labelledby="access-t">
+    <div class="wrap">
+      <h2 id="access-t">登录与授权</h2>
+      <p class="sub">你可以只登录工作台，按需连接 Google 云端硬盘。</p>
+      <div class="steps">
+        <div class="step">
+          <h3>Google 登录</h3>
+          <p>使用受邀的 Gmail 或 Google Workspace 账号登录。DroAgent 通过姓名和邮箱识别成员，按团队邀请开放工作空间。</p>
+        </div>
+        <div class="step">
+          <h3>云盘授权 <span class="badge">可选</span></h3>
+          <p>授权后，AI 可按你的要求查找文件、读取 Google 文档或更新表格。权限包括查看、修改、创建和删除文件，可随时解除。</p>
+        </div>
+      </div>
+      <p class="note">数据如何使用与保护，请阅读<a href="privacy/">隐私政策</a>与<a href="terms/">服务条款</a>。</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 DroAgent</span>
+    <ul>
+      <li><a href="./">产品介绍</a></li>
+      <li><a href="privacy/">隐私政策</a></li>
+      <li><a href="terms/">服务条款</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
